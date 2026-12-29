@@ -24,7 +24,7 @@
         "ext-json": "*",
         "ext-zlib": "*",
         "ext-phar": "*",
-        "guzzlehttp/guzzle": "^7.5.0",
+        "guzzlehttp/guzzle": "^7.19.1",
         "laravel/prompts": ">=0.1.9",
         "wikimedia/less.php": "^5.1.2",
         "scssphp/scssphp": "^2.0.0"
