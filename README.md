@@ -10,6 +10,8 @@ Cooker is the Laravel-native frontend toolkit. It gives you Tailwind, React, Vue
 Cooker auto-downloads the binaries it needs (<code>esbuild</code>, <code>tailwindcss</code>) into <code>.cooker/bin</code>. npm packages are fetched directly from the registry and stored flat in <code>.cooker/packages</code>. Built assets are written to <code>public/build</code> as static files with hashed names.
 </p>
 
+> **Cooker is winding down.** Version 10.0.1 is the final planned release. Maintenance ends 30 days after that release is published. Existing releases will remain available. For new projects, use Laravel's Vite setup. If you already use Cooker, see [Migrating from Cooker to Vite](MIGRATION.md).
+
 ***
 
 ## Table of contents
@@ -17,6 +19,7 @@ Cooker auto-downloads the binaries it needs (<code>esbuild</code>, <code>tailwin
 - [Why Cooker?](#why-cooker)
 - [Requirements](#requirements)
 - [Installation](#installation)
+- [Migrating from Cooker to Vite](MIGRATION.md)
 - [Concepts](#concepts)
 - [Adding a stack](#adding-a-stack)
 - [Adding npm packages](#adding-npm-packages)

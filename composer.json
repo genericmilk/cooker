@@ -11,7 +11,7 @@
         "frontend",
         "bundler"
     ],
-    "version": "10.0.0",
+    "version": "10.0.1",
     "license": "MIT",
     "authors": [
         {
@@ -28,6 +28,9 @@
         "laravel/prompts": ">=0.1.9",
         "wikimedia/less.php": "^5.1.2",
         "scssphp/scssphp": "^2.0.0"
+    },
+    "conflict": {
+        "symfony/filesystem": ">=5.4 <5.4.56 || >=6 <6.4.50 || >=7 <7.4.23 || >=8 <8.1.11"
     },
     "autoload": {
         "psr-4": {
